@@ -49,7 +49,7 @@
     font-size: 16px;
     font-weight: 600;
     font-family: var(--font-family);
-    padding: 28px 0;
+    padding: 24px 0;
     transition: 0.3s;
 }
 
@@ -60,7 +60,7 @@
 /* Active Navigation Link */
 .nav-links li.active a {
     color: #35D6D0;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .nav-links li.active::after {
